@@ -13,10 +13,8 @@
 ## education
 duke university (aug 2025-dec 2027), BS in mathematics and physics, minor in computer science
 
-university of virginia (aug 2024-may 2025), BS in computer science ([rodman scholar](https://engineering.virginia.edu/offices-programs/rodman-scholars-program), transferred out)
-
 ## research
-rough path theory, advised by alexander dunlap (aug 2026-present)
+stochastic analysis (rough path theory, directed polymers), advised by alexander dunlap (aug 2026-present)
 
 [condensed matter physics](https://sites.duke.edu/haravifard/) (may 2026-present)
 
@@ -25,6 +23,8 @@ analytic number theory (feb 2026-apr 2026)
 [geometry lab](https://math.virginia.edu/mathexlab/projects/) (jan 2025-may 2025)
 
 ## talks (duke undergraduate mini-colloquia)
+
+brownian motion in a magnetic field (dec 2026)
 
 an introduction to random matrix theory (oct 2026)
 
